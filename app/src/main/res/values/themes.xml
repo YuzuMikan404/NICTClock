@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.NICTClock" parent="Theme.Material3.Light.NoActionBar">
+        <item name="android:colorBackground">@color/md_background_light</item>
+        <item name="colorOnBackground">@color/md_on_background_light</item>
+        <item name="colorOnSurfaceVariant">@color/md_on_surface_variant_light</item>
+        <item name="colorPrimary">@color/md_primary_light</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+</resources>
